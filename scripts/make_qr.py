@@ -5,5 +5,5 @@ q = qrcode.QRCode(box_size=10, border=8, error_correction=qrcode.constants.ERROR
 q.add_data(URL); q.make(fit=True)
 n = q.modules_count + 16
 bs = max(10, -(-1000 // n))
-q.make_image(fill_color="black", back_color="white").resize((n * bs, n * bs), 0).save("docs/assets/apk-qr/lp.png")
+q.make_image(fill_color="black", back_color="white").resize((n * bs, n * bs), 0).save("docs/assets/apk-qr/lksj.png")
 print("qr ok", q.modules_count, n * bs)
