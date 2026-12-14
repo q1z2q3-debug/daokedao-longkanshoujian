@@ -1,0 +1,6 @@
+dist/apk-lksj/build/
+dist/apk-lksj/app/build/
+dist/apk-lksj/app/src/main/assets/
+dist/apk-lksj/.debug.keystore
+*.idsig
+__pycache__/
